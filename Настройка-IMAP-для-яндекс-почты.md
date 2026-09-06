@@ -1,4 +1,4 @@
-В самом клиент ваши настройки до написания пароля и почты должны выглядеть так:
+В самом клиент ваши настройки до написания пароля и почты должны выглядеть так(invitation@mts-link.ru):
 
 <img width="470" height="559" alt="image" src="https://github.com/user-attachments/assets/6a5def50-99fb-45e9-ab02-53a7c67d2437" />
 
